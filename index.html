@@ -351,7 +351,26 @@
    pos / zoom  -> encuadre de la caricatura dentro del círculo.
    ========================================================= */
 const familia = [
-  { id:"sonia",   nombre:"Sonia",   apellido:"Lapa",   color:"rojo", foto:"img/familia/sonia.png",   pos:"50% 22%", zoom:1.25, regalos:[] },
+  { id:"sonia",   nombre:"Sonia",   apellido:"Lapa",   color:"rojo", foto:"img/familia/sonia.png",   pos:"50% 22%", zoom:1.25,
+    regalos:[
+      { t:"Bailarina", d:"Base giratoria para decorar tortas",
+        img:"img/regalos/sonia/bailarina.jpg", tienda:"Falabella",
+        link:"https://www.falabella.com.pe/falabella-pe/product/126223550/Bailarina-para-decorar-tortas,-base-giratoria,-acero-reposteria" },
+      { t:"Vestido largo", d:"Color pastel",
+        img:"img/regalos/sonia/vestido.jpg", tienda:"Falabella",
+        link:"https://www.falabella.com.pe/falabella-pe/product/153144815/elegante-vestido-largo-de-fiesta-amarillo-pastel-diseno-romantico-y-vaporoso" },
+      { t:"Perfume",
+        img:"img/regalos/sonia/perfume.jpg",
+        links:[
+          { tienda:"Carolina Herrera", link:"https://www.falabella.com.pe/falabella-pe/product/11196445/fragancia-de-mujer-carolina-herrera-edt-50-ml" },
+          { tienda:"Ver más", link:"https://www.falabella.com.pe/falabella-pe/search?Ntt=perfume+mujer" } ] },
+      { t:"Mochila", d:"Negra",
+        img:"img/regalos/sonia/mochila.jpg", tienda:"Falabella",
+        link:"https://www.falabella.com.pe/falabella-pe/product/883817728/mochila-mujer" },
+      { t:"Lámina de silicona", d:"Para hornear",
+        img:"img/regalos/sonia/lamina.jpg", tienda:"Falabella",
+        link:"https://www.falabella.com.pe/falabella-pe/product/146464146/Plancha-De-Silicona-Para-Hornear-Carpeta-42X30Cm-Ichimatsu" },
+    ] },
   { id:"ariel",   nombre:"Ariel",   apellido:"Lapa",   color:"pino", foto:"img/familia/ariel.png",   pos:"50% 45%", zoom:1.1,  regalos:[] },
   { id:"liliana", nombre:"Liliana", apellido:"Lapa",   color:"oro",  foto:"img/familia/liliana.jpg", pos:"50% 0%",  zoom:1.12,
     regalos:[
